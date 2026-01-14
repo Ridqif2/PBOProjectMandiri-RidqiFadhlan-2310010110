@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="null" language="groovy" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="d06bd717-3f26-47c2-8348-92f926b6eb38">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<queryString language="SQL">
+		<![CDATA[SELECT * FROM pembayaran]]>
+	</queryString>
+	<field name="idorder" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="namabank" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="idbank" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="79" splitType="Stretch"/>
+	</title>
+	<pageHeader>
+		<band height="35" splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="61" splitType="Stretch">
+			<staticText>
+				<reportElement x="54" y="2" width="100" height="20" uuid="52baa72c-32a2-40e3-b536-9fc1744e224f"/>
+				<text><![CDATA[idorder]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="222" y="2" width="100" height="20" uuid="bc76c172-bdde-4b65-bb68-cc5d5670a6a2"/>
+				<text><![CDATA[namabank]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="405" y="2" width="100" height="20" uuid="e1e5d9c3-500a-40f3-995a-24eb5ff4d38f"/>
+				<text><![CDATA[idbank]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="69" splitType="Stretch">
+			<textField>
+				<reportElement x="54" y="39" width="100" height="20" uuid="fea4828a-5af7-4938-bb31-834394136d2e"/>
+				<textFieldExpression><![CDATA[$F{idorder}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="222" y="39" width="100" height="20" uuid="240095bd-2d04-458b-a3c5-0d214d5ba77b"/>
+				<textFieldExpression><![CDATA[$F{namabank}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="405" y="39" width="100" height="20" uuid="4c730332-f172-4790-9cfd-4676c83d504a"/>
+				<textFieldExpression><![CDATA[$F{idbank}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="42" splitType="Stretch"/>
+	</summary>
+</jasperReport>
